@@ -61,7 +61,7 @@
 ```
 
 
-# **PUT /user/**
+# **PUT /role/**
 
 * **Headers**
   - `Authorization: Bearer <token>`
