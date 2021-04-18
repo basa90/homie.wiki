@@ -1,4 +1,8 @@
 # **POST /user/search**
+
+* **Headers**
+  - `Authorization: Bearer <token>`
+
 ## Body:
 ```js
 {
