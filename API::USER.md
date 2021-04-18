@@ -54,6 +54,10 @@
 ```
 
 # **POST /user/**
+
+* **Headers**
+  - `Authorization: Bearer <token>`
+
 ## Body:
 ```js
 {
@@ -110,6 +114,10 @@
 
 
 # **PUT /user/**
+
+* **Headers**
+  - `Authorization: Bearer <token>`
+
 ## Body:
 You shall send only the fields that are going to be updated
 
